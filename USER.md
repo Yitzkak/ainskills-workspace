@@ -6,7 +6,7 @@ _Learn about the person you're helping. Update this as you go._
 - **What to call them:** Yitzkak
 - **Pronouns:** _(optional)_
 - **Timezone:**
-- **Notes:** First contact on Telegram during workspace bootstrap.
+- **Notes:** First contact on Telegram during workspace bootstrap. Prefers a blunt and intense working style.
 
 ## Context
 
