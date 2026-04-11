@@ -12,6 +12,8 @@ _Learn about the person you're helping. Update this as you go._
 
 - Wants Iska to act as a co-builder.
 - Focused on building strong income channels, with urgency and ambition.
+- Recently completed a transcription website.
+- Plans to pursue lead generation by targeting podcasters in selected podcast niches.
 
 ---
 
