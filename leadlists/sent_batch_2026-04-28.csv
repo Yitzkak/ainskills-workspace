@@ -1,0 +1,42 @@
+batch_name,lead,to,subject,status,date
+law_firms,Veritext Legal Solutions,info@veritext.com,Human-reviewed transcription for legal professionals,SEND_OK,2026-04-28
+law_firms,U.S. Legal Support,info@uslegalsupport.com,Accurate transcripts for legal support services,SEND_OK,2026-04-28
+law_firms,Planet Depos,info@planetdepos.com,Precision transcripts for deposition services,SEND_OK,2026-04-28
+law_firms,Magnolia Legal,info@magnolialegal.com,Reliable transcripts for legal firms,SEND_OK,2026-04-28
+law_firms,TSG Reporting,info@tsgreporting.com,Accurate deposition transcripts by humans,SEND_OK,2026-04-28
+law_firms,Regency Court Reporters,info@regencyreporting.com,Precision transcripts for court reporters,SEND_OK,2026-04-28
+law_firms,Latham & Watkins,info@lw.com,Supporting legal teams with accurate transcripts,SEND_OK,2026-04-28
+law_firms,Kirkland & Ellis,info@kirkland.com,Human-reviewed transcription for legal work,SEND_OK,2026-04-28
+law_firms,Baker McKenzie,info@bakermckenzie.com,Global transcription support for legal teams,SEND_OK,2026-04-28
+law_firms,DLA Piper,info@dlapiper.com,Accurate transcripts for global legal teams,SEND_OK,2026-04-28
+law_firms,Skadden Arps,info@skadden.com,Human-reviewed transcription for legal work,SEND_OK,2026-04-28
+law_firms,Hogan Lovells,info@hoganlovells.com,Precision transcripts for legal teams,SEND_OK,2026-04-28
+law_firms,Morgan & Morgan,info@forthepeople.com,Supporting legal teams with accurate transcripts,SEND_OK,2026-04-28
+law_firms,Jones Day,info@jonesday.com,Accurate transcripts for legal documentation,SEND_OK,2026-04-28
+law_firms,Sidley Austin,info@sidley.com,Precision transcription for legal firms,SEND_OK,2026-04-28
+law_firms,Ropes & Gray,info@ropesgray.com,Legal transcription by humans,SEND_OK,2026-04-28
+schools,Harvard University,media@harvard.edu,Human-reviewed transcription for research departments,SEND_OK,2026-04-28
+schools,Stanford University,media@stanford.edu,Accurate academic transcription services,SEND_OK,2026-04-28
+schools,Yale University,communications@yale.edu,Human-reviewed transcription for researchers,SEND_OK,2026-04-28
+schools,Princeton University,communications@princeton.edu,Reliable transcription for academic research,SEND_OK,2026-04-28
+schools,Columbia University,communications@columbia.edu,Academic transcription at $0.50/min,SEND_OK,2026-04-28
+schools,University of Chicago,communications@uchicago.edu,Human-reviewed transcription for UChicago research,SEND_OK,2026-04-28
+schools,University of Pennsylvania,communications@upenn.edu,Accurate transcription for Penn research,SEND_OK,2026-04-28
+schools,Duke University,communications@duke.edu,Research transcription for Duke departments,SEND_OK,2026-04-28
+schools,Northwestern University,communications@northwestern.edu,Transcription for Northwestern research teams,SEND_OK,2026-04-28
+schools,MIT,media@mit.edu,Precision transcription for MIT research,SEND_OK,2026-04-28
+writers,The Paris Review,info@theparisreview.org,Transcription for writers and editors,SEND_OK,2026-04-28
+writers,Poets & Writers,editors@pw.org,Accurate transcription for literary content,SEND_OK,2026-04-28
+writers,Literary Hub,info@lithub.com,Human-reviewed transcription for Lit Hub,SEND_OK,2026-04-28
+writers,Granta Magazine,info@granta.com,Transcription for Granta interviews,SEND_OK,2026-04-28
+writers,Writer's Digest,editors@writersdigest.com,Transcription for writing professionals,SEND_OK,2026-04-28
+writers,The Rumpus,info@therumpus.net,Accurate transcription for interviews,SEND_OK,2026-04-28
+writers,Electric Literature,info@electricliterature.com,Transcription for literary media,SEND_OK,2026-04-28
+writers,The Atlantic,letters@theatlantic.com,Transcription for editorial team,SEND_OK,2026-04-28
+writers,The New Yorker,info@newyorker.com,Accurate transcription for editorial team,SEND_OK,2026-04-28
+writers,Brevity Magazine,editors@brevitymag.com,Transcription for writers,SEND_OK,2026-04-28
+writers,McSweeney's,editors@mcsweeneys.net,Transcription for creative content,SEND_OK,2026-04-28
+writers,Longreads,info@longreads.com,Accurate transcription for editorial team,SEND_OK,2026-04-28
+writers,The Sun Magazine,letters@thesunmagazine.org,Transcription for literary magazine,SEND_OK,2026-04-28
+writers,Narrative Magazine,editors@narrativemagazine.com,Transcription for literary content,SEND_OK,2026-04-28
+writers,The Writer Magazine,editors@writermag.com,Transcription for editorial team,SEND_OK,2026-04-28

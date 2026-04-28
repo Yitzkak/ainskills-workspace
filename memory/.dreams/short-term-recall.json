@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-14T12:47:11.752Z",
+  "entries": {
+    "memory:memory/2026-04-11.md:1:15": {
+      "key": "memory:memory/2026-04-11.md:1:15",
+      "path": "memory/2026-04-11.md",
+      "startLine": 1,
+      "endLine": 15,
+      "source": "memory",
+      "snippet": "# 2026-04-11 - Fresh workspace bootstrap started in direct Telegram chat. - User introduced themself as Yitzkak. - User named the assistant Iska. - User defined Iska's role as a co-builder on an ambitious path to build strong income channels. - User wants Iska's style to be blunt and intense. - User recently completed a transcription website and is ready to start outbound lead generation. - Initial target market is podcasters in selected niches. - Built an initial 60-lead podcast prospect CSV in the workspace using Feedspot-ranked niche pages after Listen Notes blocked the current IP. - Scored the seed list down to a top-25 shortlist and enriched it with contact pages or visible emails wher",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.1003569811582563,
+      "maxScore": 0.44885738193988794,
+      "firstRecalledAt": "2026-04-12T22:24:27.084Z",
+      "lastRecalledAt": "2026-04-14T12:47:11.752Z",
+      "queryHashes": [
+        "7b39e0f21932",
+        "99223396994c",
+        "2e7de1d971e2"
+      ],
+      "recallDays": [
+        "2026-04-12",
+        "2026-04-14"
+      ],
+      "conceptTags": [
+        "co-builder",
+        "60-lead",
+        "feedspot-ranked",
+        "top-25",
+        "fresh",
+        "bootstrap",
+        "started",
+        "direct"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1:12": {
+      "key": "memory:memory/2026-04-12.md:1:12",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "# 2026-04-12 - User is Yitzkak. Assistant identity chosen as Iska. - User wants Iska to act as a blunt, intense co-builder focused on building income channels aggressively. - User recently completed the transcription website Scriptorfi (https://scriptorfi.com/) and wants to pursue lead generation targeting podcasters in selected niches. - Scriptorfi positioning insight: site currently reads more like a self-serve editor/SaaS than a done-for-you transcription service; recommended stronger service-first messaging for podcast transcription. - Generated lead research assets in workspace under leadlists/, including an initial 60-lead CSV and an enriched top-25 shortlist for podcast outreach. - D",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.037495771050453,
+      "maxScore": 0.4465201288461685,
+      "firstRecalledAt": "2026-04-12T22:24:27.084Z",
+      "lastRecalledAt": "2026-04-14T12:47:11.752Z",
+      "queryHashes": [
+        "7b39e0f21932",
+        "99223396994c",
+        "2e7de1d971e2"
+      ],
+      "recallDays": [
+        "2026-04-12",
+        "2026-04-14"
+      ],
+      "conceptTags": [
+        "co-builder",
+        "scriptorfi.com",
+        "self-serve",
+        "editor/saas",
+        "done-for-you",
+        "service-first",
+        "60-lead",
+        "top-25"
+      ]
+    }
+  }
+}

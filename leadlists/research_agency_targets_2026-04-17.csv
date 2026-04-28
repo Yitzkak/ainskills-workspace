@@ -1,0 +1,52 @@
+company_name,website,category,notes
+Ipsos,https://www.ipsos.com/,market_research,Global market research
+Kantar,https://www.kantar.com/,market_research,Data, insights and consulting
+Nielsen,https://www.nielsen.com/,market_research,Media and consumer research
+GfK,https://www.gfk.com/,market_research,Consumer and market research
+Forrester,https://www.forrester.com/,market_research,Research and advisory
+Gartner,https://www.gartner.com/,market_research,Research and advisory
+IDC,https://www.idc.com/,market_research,Market intelligence
+Accenture Research,https://www.accenture.com/us-en/services/research-index,market_research,Research and insights
+McKinsey & Company,https://www.mckinsey.com/,consulting_research,Research and insights
+Boston Consulting Group,https://www.bcg.com/,consulting_research,Research and insights
+Bain & Company,https://www.bain.com/,consulting_research,Research and insights
+Deloitte Insights,https://www2.deloitte.com/us/en/insights.html,consulting_research,Research and insights
+PwC Research,https://www.pwc.com/,consulting_research,Research and insights
+EY Insights,https://www.ey.com/en_gl/insights,consulting_research,Research and insights
+KPMG Insights,https://home.kpmg/xx/en/home/insights.html,consulting_research,Research and insights
+Qualtrics,https://www.qualtrics.com/,research_platform,Experience management
+SurveyMonkey,https://www.surveymonkey.com/,research_platform,Survey platform
+UserTesting,https://www.usertesting.com/,ux_research,User experience research
+UserZoom,https://www.userzoom.com/,ux_research,UX research platform
+dscout,https://dscout.com/,ux_research,Qualitative research platform
+Lookback,https://lookback.io/,ux_research,User research platform
+Validately,https://validately.com/,ux_research,User research
+UserInterviews,https://www.userinterviews.com/,ux_research,Participant recruitment
+Ethnio,https://ethn.io/,ux_research,Participant recruitment
+Rebecca,https://rebecca.ai/,ux_research,AI for user research
+EnjoyHQ,https://www.enjoyhq.com/,ux_research,Research repository
+Dovetail,https://dovetail.com/,ux_research,Research repository
+Aurelius,https://aureliuslab.com/,ux_research,Research repository
+Reframer,https://www.optimalworkshop.com/reframer,ux_research,Qualitative analysis
+Optimal Workshop,https://www.optimalworkshop.com/,ux_research,UX research tools
+Maze,https://maze.co/,ux_research,Product research
+Useberry,https://www.useberry.com/,ux_research,User testing
+Hotjar,https://www.hotjar.com/,ux_research,Behavior analytics
+FullStory,https://www.fullstory.com/,ux_research,Digital experience analytics
+Mixpanel,https://mixpanel.com/,ux_research,Product analytics
+Amplitude,https://amplitude.com/,ux_research,Product analytics
+Heap,https://heap.io/,ux_research,Product analytics
+Pendo,https://www.pendo.io/,ux_research,Product experience
+Productboard,https://www.productboard.com/,ux_research,Product management
+Aha!,https://www.aha.io/,ux_research,Product management
+Roadmunk,https://roadmunk.com/,ux_research,Product roadmapping
+ProdPad,https://www.prodpad.com/,ux_research,Product management
+Canny,https://canny.io/,ux_research,Feedback management
+Savio,https://www.savio.io/,ux_research,Feedback tracking
+Feature Upvote,https://featureupvote.com/,ux_research,Feedback boards
+UserVoice,https://www.uservoice.com/,ux_research,Feedback management
+ProductPlan,https://www.productplan.com/,ux_research,Product roadmapping
+Airfocus,https://airfocus.com/,ux_research,Product management
+Craft.io,https://craft.io/,ux_research,Product management
+Dragonboat,https://dragonboat.io/,ux_research,Product portfolio
+Receptive,https://receptive.io/,ux_research,Product feedback
