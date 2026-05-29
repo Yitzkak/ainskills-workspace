@@ -1,0 +1,44 @@
+﻿[
+    {
+        "email":  "podcasts@christianitytoday.com",
+        "status":  "sent",
+        "campaign":  "ministry",
+        "name":  "Christianity Today",
+        "date":  "2026-05-16"
+    },
+    {
+        "email":  "info@bcsmn.edu",
+        "status":  "sent",
+        "campaign":  "ministry",
+        "name":  "Bethlehem College \u0026 Seminary",
+        "date":  "2026-05-16"
+    },
+    {
+        "email":  "clips@h3h3productions.com",
+        "status":  "sent",
+        "campaign":  "social-podcaster",
+        "name":  "The H3TV Clips",
+        "date":  "2026-05-16"
+    },
+    {
+        "email":  "hello@thewhyfiles.com",
+        "status":  "sent",
+        "campaign":  "social-podcaster",
+        "name":  "The Why Files",
+        "date":  "2026-05-16"
+    },
+    {
+        "email":  "hello@nickdigiovanni.com",
+        "status":  "sent",
+        "campaign":  "social-podcaster",
+        "name":  "Nick DiGiovanni",
+        "date":  "2026-05-16"
+    },
+    {
+        "email":  "matt@twoshow.com",
+        "status":  "sent",
+        "campaign":  "social-podcaster",
+        "name":  "Matt Wood",
+        "date":  "2026-05-16"
+    }
+]

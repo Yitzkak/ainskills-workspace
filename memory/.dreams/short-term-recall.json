@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-14T12:47:11.752Z",
+  "updatedAt": "2026-05-28T07:10:02.930Z",
   "entries": {
     "memory:memory/2026-04-11.md:1:15": {
       "key": "memory:memory/2026-04-11.md:1:15",
@@ -9,21 +9,28 @@
       "endLine": 15,
       "source": "memory",
       "snippet": "# 2026-04-11 - Fresh workspace bootstrap started in direct Telegram chat. - User introduced themself as Yitzkak. - User named the assistant Iska. - User defined Iska's role as a co-builder on an ambitious path to build strong income channels. - User wants Iska's style to be blunt and intense. - User recently completed a transcription website and is ready to start outbound lead generation. - Initial target market is podcasters in selected niches. - Built an initial 60-lead podcast prospect CSV in the workspace using Feedspot-ranked niche pages after Listen Notes blocked the current IP. - Scored the seed list down to a top-25 shortlist and enriched it with contact pages or visible emails wher",
-      "recallCount": 3,
+      "recallCount": 7,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1.1003569811582563,
+      "totalScore": 2.61941909790039,
       "maxScore": 0.44885738193988794,
       "firstRecalledAt": "2026-04-12T22:24:27.084Z",
-      "lastRecalledAt": "2026-04-14T12:47:11.752Z",
+      "lastRecalledAt": "2026-05-28T07:10:02.930Z",
       "queryHashes": [
         "7b39e0f21932",
         "99223396994c",
-        "2e7de1d971e2"
+        "2e7de1d971e2",
+        "41c57cdf27ba",
+        "33f1ab8795d1",
+        "806cf3412d3c",
+        "3ed9b60616cf"
       ],
       "recallDays": [
         "2026-04-12",
-        "2026-04-14"
+        "2026-04-14",
+        "2026-05-14",
+        "2026-05-26",
+        "2026-05-28"
       ],
       "conceptTags": [
         "co-builder",
@@ -43,21 +50,27 @@
       "endLine": 12,
       "source": "memory",
       "snippet": "# 2026-04-12 - User is Yitzkak. Assistant identity chosen as Iska. - User wants Iska to act as a blunt, intense co-builder focused on building income channels aggressively. - User recently completed the transcription website Scriptorfi (https://scriptorfi.com/) and wants to pursue lead generation targeting podcasters in selected niches. - Scriptorfi positioning insight: site currently reads more like a self-serve editor/SaaS than a done-for-you transcription service; recommended stronger service-first messaging for podcast transcription. - Generated lead research assets in workspace under leadlists/, including an initial 60-lead CSV and an enriched top-25 shortlist for podcast outreach. - D",
-      "recallCount": 3,
+      "recallCount": 6,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1.037495771050453,
+      "totalScore": 2.2177904337644576,
       "maxScore": 0.4465201288461685,
       "firstRecalledAt": "2026-04-12T22:24:27.084Z",
-      "lastRecalledAt": "2026-04-14T12:47:11.752Z",
+      "lastRecalledAt": "2026-05-28T07:10:02.930Z",
       "queryHashes": [
         "7b39e0f21932",
         "99223396994c",
-        "2e7de1d971e2"
+        "2e7de1d971e2",
+        "41c57cdf27ba",
+        "33f1ab8795d1",
+        "3ed9b60616cf"
       ],
       "recallDays": [
         "2026-04-12",
-        "2026-04-14"
+        "2026-04-14",
+        "2026-05-14",
+        "2026-05-26",
+        "2026-05-28"
       ],
       "conceptTags": [
         "co-builder",
@@ -68,6 +81,363 @@
         "service-first",
         "60-lead",
         "top-25"
+      ]
+    },
+    "memory:memory/2026-04-14.md:1:8": {
+      "key": "memory:memory/2026-04-14.md:1:8",
+      "path": "memory/2026-04-14.md",
+      "startLine": 1,
+      "endLine": 8,
+      "source": "memory",
+      "snippet": "# 2026-04-14 - Checked delivery status of the outreach batch sent from hello@scriptorfi.com. Send log showed 10 SMTP-accepted sends; bounce inspection found at least two failures: webmaster@twit.tv and b.huggett@us.nature.com. - Verified that the mailbox had an IMAP Sent folder at INBOX.Sent, but it was initially empty because SMTP sends were not being copied there automatically. - Added a reusable local helper script (scripts/send_with_sent_copy.py) that sends via SMTP and appends a copy of each message to INBOX.Sent via IMAP. - Verified the new sent-copy workflow with a self-test email to hello@scriptorfi.com; INBOX.Sent now contains the self-test message. - Mailbox credentials are still",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.1596072733402252,
+      "maxScore": 0.40720649957656857,
+      "firstRecalledAt": "2026-05-02T22:39:49.843Z",
+      "lastRecalledAt": "2026-05-28T07:04:11.533Z",
+      "queryHashes": [
+        "0dcc53cd6025",
+        "2d4264f63d03",
+        "806cf3412d3c"
+      ],
+      "recallDays": [
+        "2026-05-02",
+        "2026-05-26",
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "scriptorfi.com",
+        "smtp-accepted",
+        "twit.tv",
+        "b.huggett",
+        "us.nature.com",
+        "inbox.sent",
+        "scripts/send-with-sent-copy.py",
+        "sent-copy"
+      ]
+    },
+    "memory:memory/2026-04-15.md:1:6": {
+      "key": "memory:memory/2026-04-15.md:1:6",
+      "path": "memory/2026-04-15.md",
+      "startLine": 1,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "# 2026-04-15 - Continued podcast outreach for Scriptorfi. - Used the new send-with-sent-copy workflow to send additional outreach emails to kcushman@trapelohealth.com, info@trapelohealth.com, and gerald@simplycyber.io. - Trapelo and Simply Cyber exposed usable direct email addresses in page source, which was more productive than broad crawling.",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7986407965421676,
+      "maxScore": 0.44683993756771084,
+      "firstRecalledAt": "2026-05-02T22:39:49.843Z",
+      "lastRecalledAt": "2026-05-28T07:10:02.930Z",
+      "queryHashes": [
+        "0dcc53cd6025",
+        "3ed9b60616cf"
+      ],
+      "recallDays": [
+        "2026-05-02",
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "send-with-sent-copy",
+        "trapelohealth.com",
+        "simplycyber.io",
+        "continued",
+        "podcast",
+        "outreach",
+        "scriptorfi",
+        "used"
+      ]
+    },
+    "memory:memory/2026-05-04.md:23:48": {
+      "key": "memory:memory/2026-05-04.md:23:48",
+      "path": "memory/2026-05-04.md",
+      "startLine": 23,
+      "endLine": 48,
+      "source": "memory",
+      "snippet": "- **21 emails sent** from hello@scriptorfi.com to PhD research departments, podcasts, legal, and market research - **6 connection timeouts** (Cornell, UC Berkeley PoliSci, The Verge, Clio, Kantar — retries needed) - **Email copy used:** Short, direct question about interview transcription + offer to transcribe a sample for free - Previous batch (Apr 28): 41 sent, mostly bounced or no replies. 1 lead: Esquire Deposition Solutions (automated ticket) - Need to check inbox tomorrow for any replies ## Notes - hello@scriptorfi.com password was changed — now updated to `4QCXV-Qule8;` - SMTP from premium339.web-hosting.com has intermittent connection timeouts — may need to retry failed sends - No r",
+      "recallCount": 4,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.5924579888582229,
+      "maxScore": 0.42552365362644196,
+      "firstRecalledAt": "2026-05-26T13:24:09.869Z",
+      "lastRecalledAt": "2026-05-28T07:10:02.930Z",
+      "queryHashes": [
+        "33f1ab8795d1",
+        "2d4264f63d03",
+        "806cf3412d3c",
+        "3ed9b60616cf"
+      ],
+      "recallDays": [
+        "2026-05-26",
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "scriptorfi.com",
+        "4qcxv-qule8",
+        "premium339.web-hosting.com",
+        "emails",
+        "sent",
+        "hello",
+        "phd",
+        "research"
+      ]
+    },
+    "memory:memory/2026-05-04.md:1:25": {
+      "key": "memory:memory/2026-05-04.md:1:25",
+      "path": "memory/2026-05-04.md",
+      "startLine": 1,
+      "endLine": 25,
+      "source": "memory",
+      "snippet": "## May 4 — Email Outreach - **21 emails sent** from hello@scriptorfi.com to PhD research departments, podcasts, legal, and market research - **6 connection timeouts** (Cornell, UC Berkeley PoliSci, The Verge, Clio, Kantar — retries needed) - **Email copy used:** Short, direct question about interview transcription + offer to transcribe a sample for free - Previous batch (Apr 28): 41 sent, mostly bounced or no replies. 1 lead: Esquire Deposition Solutions (automated ticket) - Need to check inbox tomorrow for any replies ## Notes - hello@scriptorfi.com password was changed — now updated to `4QCXV-Qule8;` - SMTP from premium339.web-hosting.com has intermittent connection timeouts — may need t",
+      "recallCount": 4,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.6039445251226425,
+      "maxScore": 0.4299771100282669,
+      "firstRecalledAt": "2026-05-26T13:24:09.869Z",
+      "lastRecalledAt": "2026-05-28T07:10:02.930Z",
+      "queryHashes": [
+        "33f1ab8795d1",
+        "2d4264f63d03",
+        "806cf3412d3c",
+        "3ed9b60616cf"
+      ],
+      "recallDays": [
+        "2026-05-26",
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "scriptorfi.com",
+        "4qcxv-qule8",
+        "premium339.web-hosting.com",
+        "may",
+        "email",
+        "outreach",
+        "emails",
+        "sent"
+      ]
+    },
+    "memory:memory/2026-05-02.md:22:49": {
+      "key": "memory:memory/2026-05-02.md:22:49",
+      "path": "memory/2026-05-02.md",
+      "startLine": 22,
+      "endLine": 49,
+      "source": "memory",
+      "snippet": "2. **Payment collection** — website exists, PayPal account exists (need the details to use them) 3. **Fix inbox** — email forwarding or IMAP so we can see replies 4. **Partnership outreach** — market research agencies who can white-label or refer 5. **Send more emails** — higher volume, better targeting 6. **YouTube bot** is set up and running separately for that project ## Key Decisions Moving Forward - Yitzkak is consulted only for: access credentials, approvals on spending money, technical roadblocks I cannot solve - Everything else: I decide, I build, I execute - Progress logged daily; Yitzkak checks in at his discretion - Target: $100 by June 1, 2026 # 2026-05-02 ## Business Mandate C",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.35626311898231505,
+      "maxScore": 0.35626311898231505,
+      "firstRecalledAt": "2026-05-26T13:24:09.869Z",
+      "lastRecalledAt": "2026-05-26T13:24:09.869Z",
+      "queryHashes": [
+        "33f1ab8795d1"
+      ],
+      "recallDays": [
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "white-label",
+        "payment",
+        "collection",
+        "website",
+        "exists",
+        "paypal",
+        "account",
+        "need"
+      ]
+    },
+    "memory:memory/2026-04-28.md:40:50": {
+      "key": "memory:memory/2026-04-28.md:40:50",
+      "path": "memory/2026-04-28.md",
+      "startLine": 40,
+      "endLine": 50,
+      "source": "memory",
+      "snippet": "- Universities: 10 sent (today) - Writers: 15 sent (today) - **Approximate total**: 61+ emails ## Key Decisions - Law firms are a strong fit for Scriptorfi — depositions, legal filings, and client meetings all need accurate transcription - Universities are long-term plays — research departments year-round need transcription - Writers/magazines are a lighter fit but worth testing (interviews, podcast transcripts) - Generic info@/communications@/media@ addresses used for reach — expect ~30-50% bounce rate - Yitzkak will post social media content manually; assistant provides all copy-paste ready material",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.3521717369556427,
+      "maxScore": 0.3521717369556427,
+      "firstRecalledAt": "2026-05-26T13:24:09.869Z",
+      "lastRecalledAt": "2026-05-26T13:24:09.869Z",
+      "queryHashes": [
+        "33f1ab8795d1"
+      ],
+      "recallDays": [
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "long-term",
+        "year-round",
+        "writers/magazines",
+        "30-50",
+        "copy-paste",
+        "universities",
+        "sent",
+        "writers"
+      ]
+    },
+    "memory:memory/2026-05-15.md:1:19": {
+      "key": "memory:memory/2026-05-15.md:1:19",
+      "path": "memory/2026-05-15.md",
+      "startLine": 1,
+      "endLine": 19,
+      "source": "memory",
+      "snippet": "# 2026-05-15 — Day 15: Scriptorfi Outreach, Cron Fix ## Outreach Execution - **Sent 43 emails** via SMTP (premium339.web-hosting.com:587, hello@scriptorfi.com) - 14 churches (Seacoast, NewSpring, Highlands, Menlo, Bayside, Flatirons, Granger, NewPointe, Crosspoint, Harvest, Free Chapel, Transformation, Resurgence, Calvary) - 8 court firms (Depo.com, Reporters Ink, McCurley, Alderson, Esquire, Barrett, Durham, National Court Reporters) - 12 academic orgs (PhD Comics, ResearchGate, Academia.edu, PhD Balance, Thesis Whisperer, Professor Is In, Chronicle, Inside Higher Ed, Times Higher Ed, Nature, Springer, Elsevier) - 9 podcast platforms (Search Podcast, Buzzsprout, Castos, Transistor,",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.41494405567646026,
+      "maxScore": 0.41494405567646026,
+      "firstRecalledAt": "2026-05-26T13:24:14.501Z",
+      "lastRecalledAt": "2026-05-26T13:24:14.501Z",
+      "queryHashes": [
+        "2d4264f63d03"
+      ],
+      "recallDays": [
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "premium339.web-hosting.com",
+        "scriptorfi.com",
+        "depo.com",
+        "academia.edu",
+        "day",
+        "scriptorfi",
+        "outreach",
+        "cron"
+      ]
+    },
+    "memory:memory/2026-05-15.md:14:34": {
+      "key": "memory:memory/2026-05-15.md:14:34",
+      "path": "memory/2026-05-15.md",
+      "startLine": 14,
+      "endLine": 34,
+      "source": "memory",
+      "snippet": "- Replaced with real daily actions (check leads, send emails, find new leads) - Cron runs 8 AM Africa/Lagos ## SIGKILL Pattern - Long-running Node.js scripts (especially file I/O + large array operations) consistently hit SIGKILL - Workaround: use PowerShell `Add-Content` for small writes, split array operations, keep exec timeouts under 30s - Email SMTP via PowerShell `Net.Mail.SmtpClient` works reliably ## Tracking JSON - Rebuilt tracking.json from scratch with 82 records (19 initial + 43 today + 8 bounced) - Current leads: 50 active (pending 0), 82 total tracked - `$0.50` in double-quoted strings breaks PowerShell — use single quotes or `@'...'@` ## AInSkills Bot - Configured as OpenCl",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.39417808055877684,
+      "maxScore": 0.39417808055877684,
+      "firstRecalledAt": "2026-05-26T13:24:14.501Z",
+      "lastRecalledAt": "2026-05-26T13:24:14.501Z",
+      "queryHashes": [
+        "2d4264f63d03"
+      ],
+      "recallDays": [
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "africa/lagos",
+        "long-running",
+        "node.js",
+        "i/o",
+        "add-content",
+        "net.mail.smtpclient",
+        "tracking.json",
+        "0.50"
+      ]
+    },
+    "memory:memory/2026-05-25.md:1:14": {
+      "key": "memory:memory/2026-05-25.md:1:14",
+      "path": "memory/2026-05-25.md",
+      "startLine": 1,
+      "endLine": 14,
+      "source": "memory",
+      "snippet": "# 2026-05-25 ## Scriptorfi Outreach - Inbox checked: 236 total, no human responses (all delivery delays/failures) - Sent 15 new leads: 9 university writing centers + 6 transcription competitors (Trint, Otter.ai, Descript, Nuance, Verbit, 3Play Media) - 15/15 delivered, 0 bounces - Tracking now at 192 total records ## Cron Fix - Scriptorfi Daily Execution cron was failing silently (21 consecutive errors — all timed out) - Switched from isolated to **current session** binding with 10-min timeout - Will fire at 8 AM Africa/Lagos every day and wake this chat - First proper run tomorrow morning",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8064957410097122,
+      "maxScore": 0.41342263817787167,
+      "firstRecalledAt": "2026-05-26T13:24:14.501Z",
+      "lastRecalledAt": "2026-05-28T07:10:02.930Z",
+      "queryHashes": [
+        "2d4264f63d03",
+        "3ed9b60616cf"
+      ],
+      "recallDays": [
+        "2026-05-26",
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "delays/failures",
+        "otter.ai",
+        "15/15",
+        "10-min",
+        "africa/lagos",
+        "scriptorfi",
+        "outreach",
+        "inbox"
+      ]
+    },
+    "memory:memory/2026-04-17.md:58:65": {
+      "key": "memory:memory/2026-04-17.md:58:65",
+      "path": "memory/2026-04-17.md",
+      "startLine": 58,
+      "endLine": 65,
+      "source": "memory",
+      "snippet": "- Email miner script (`find_visible_emails.py`) works but needs refinement for research agency sites - Research agency sites often hide emails behind contact forms; need smarter extraction - Batch sending workflow (`send_batch_from_csv.py`) proven reliable ### User Context - User wants aggressive outreach but understands need for deliverability protection - Research agency lane is new direction based on actual customer base (court reporters, PhD students, focus groups) - Goal remains 20 emails/day across multiple segments",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.4074895292520523,
+      "maxScore": 0.4074895292520523,
+      "firstRecalledAt": "2026-05-28T07:04:11.533Z",
+      "lastRecalledAt": "2026-05-28T07:04:11.533Z",
+      "queryHashes": [
+        "806cf3412d3c"
+      ],
+      "recallDays": [
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "find-visible-emails.py",
+        "send-batch-from-csv.py",
+        "emails/day",
+        "email",
+        "miner",
+        "script",
+        "works",
+        "but"
+      ]
+    },
+    "memory:memory/2026-04-16.md:12:17": {
+      "key": "memory:memory/2026-04-16.md:12:17",
+      "path": "memory/2026-04-16.md",
+      "startLine": 12,
+      "endLine": 17,
+      "source": "memory",
+      "snippet": "- The effective sourcing approach is now clear: use the existing lead pool first, mine visible emails from real company-backed podcast sites, avoid broad wasteful crawls, and then send from the fixed Sent-copy workflow. - Sent a fresh 8-email outreach batch from the verified shortlist to Village Global, TWiT, Defensive Security, Forcepoint, and SANS using the Sent-copy workflow. - A CSV quoting bug in the first batch file broke the two Defensive Security rows; both were resent directly and accepted after correction. - Built a first research-agency target set and segment-specific outreach copy. - Sent the first 3 research-agency outreach emails to Kadence, Alter Agents, and Antedote using the",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.3952861666679382,
+      "maxScore": 0.3952861666679382,
+      "firstRecalledAt": "2026-05-28T07:04:11.533Z",
+      "lastRecalledAt": "2026-05-28T07:04:11.533Z",
+      "queryHashes": [
+        "806cf3412d3c"
+      ],
+      "recallDays": [
+        "2026-05-28"
+      ],
+      "conceptTags": [
+        "company-backed",
+        "sent-copy",
+        "8-email",
+        "research-agency",
+        "segment-specific",
+        "the",
+        "effective",
+        "sourcing"
       ]
     }
   }

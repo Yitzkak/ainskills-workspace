@@ -1,0 +1,107 @@
+[
+  {
+    "email": "jack@darknetdiaries.com",
+    "name": "Darknet Diaries - Jack Rhysider",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "ben@acquired.fm",
+    "name": "Acquired FM - Ben Gilbert",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "david@acquired.fm",
+    "name": "Acquired FM - David Rosenthal",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "hello@thewhyfiles.com",
+    "name": "The Why Files - AJ",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "podcast@nature.com",
+    "name": "First Rounders - Nature Biotech",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "rahul@biotech2050.com",
+    "name": "Biotech 2050 Podcast",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "dan@dancarlin.com",
+    "name": "Hardcore History - Dan Carlin",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "acquired@acquired.fm",
+    "name": "Acquired - general",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "info@alm.com",
+    "name": "Law.com - ALM",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "legal@reuters.com",
+    "name": "Reuters Legal News",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "bloomberg.law@bloomberg.net",
+    "name": "Bloomberg Law",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "info@ipsos.com",
+    "name": "Ipsos - Research Ops",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "info@pewresearch.org",
+    "name": "Pew Research Center",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "gallup@gallup.com",
+    "name": "Gallup Research",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  },
+  {
+    "email": "press@forrester.com",
+    "name": "Forrester Research",
+    "status": "sent",
+    "error": null,
+    "date": "2026-05-26"
+  }
+]

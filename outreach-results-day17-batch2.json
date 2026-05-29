@@ -1,0 +1,30 @@
+[
+    {
+        "name":  "Rich Brooks - Agents of Change",
+        "email":  "rich@theagentsofchange.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:04:48Z"
+    },
+    {
+        "name":  "Content Allies - Jake \u0026 TJ",
+        "email":  "hello@contentallies.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:04:54Z"
+    },
+    {
+        "name":  "Omer Khan - SaaS Podcast",
+        "email":  "omer@saasclub.io",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:05:01Z"
+    },
+    {
+        "name":  "Tan Sukhera - Piar Podcast",
+        "email":  "tan@piar.co",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:05:08Z"
+    }
+]

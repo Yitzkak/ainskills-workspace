@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "skills": {
+    "deep-research-prime": {
+      "version": "0.1.0",
+      "installedAt": 1779704377822
+    },
+    "wordpress-rest-api": {
+      "version": "0.6.0",
+      "installedAt": 1779403579395
+    },
+    "wordpress": {
+      "version": "1.0.0",
+      "installedAt": 1779403613597
+    },
+    "call-web-search-agent": {
+      "version": "0.1.0",
+      "installedAt": 1779707933456
+    },
+    "call-academic-search-agent": {
+      "version": "0.1.0",
+      "installedAt": 1779707966049
+    },
+    "n2-free-search": {
+      "version": "1.0.0",
+      "installedAt": 1779708031967
+    },
+    "deep-research-surf": {
+      "version": "0.2.3",
+      "installedAt": 1779708767016
+    }
+  }
+}

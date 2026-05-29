@@ -1,2 +1,15 @@
-state/email_runtime.json
-state/*.py
+# Ignore sensitive and generated files
+TOOLS.md
+IDENTITY.md
+node_modules/
+.env
+*.log
+**/secrets/
+**/credentials/
+**/package-lock.json
+**/node_modules/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

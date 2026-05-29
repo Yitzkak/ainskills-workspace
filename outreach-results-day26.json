@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Darknet Diaries - Jack Rhysider",
+    "email": "jack@darknetdiaries.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Acquired FM - Ben Gilbert",
+    "email": "ben@acquired.fm",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Acquired FM - David Rosenthal",
+    "email": "david@acquired.fm",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "The Why Files - AJ",
+    "email": "hello@thewhyfiles.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "First Rounders - Nature Biotech",
+    "email": "podcast@nature.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Biotech 2050 Podcast",
+    "email": "rahul@biotech2050.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Hardcore History - Dan Carlin",
+    "email": "dan@dancarlin.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Acquired - general",
+    "email": "acquired@acquired.fm",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Law.com - ALM",
+    "email": "info@alm.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Reuters Legal News",
+    "email": "legal@reuters.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Bloomberg Law",
+    "email": "bloomberg.law@bloomberg.net",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Ipsos - Research Ops",
+    "email": "info@ipsos.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Pew Research Center",
+    "email": "info@pewresearch.org",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Gallup Research",
+    "email": "gallup@gallup.com",
+    "success": true,
+    "error": null
+  },
+  {
+    "name": "Forrester Research",
+    "email": "press@forrester.com",
+    "success": true,
+    "error": null
+  }
+]

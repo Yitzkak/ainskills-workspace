@@ -1,0 +1,9 @@
+{
+  "email": "hello@scriptorfi.com",
+  "password": "4QCXV-Qule8;",
+  "smtp_host": "premium339.web-hosting.com",
+  "smtp_port": "465",
+  "imap_host": "premium339.web-hosting.com",
+  "imap_port": "993",
+  "sent_folder": "INBOX.Sent"
+}

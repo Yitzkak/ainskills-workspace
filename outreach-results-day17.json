@@ -1,0 +1,58 @@
+[
+    {
+        "name":  "Foundersuite (How I Raised It)",
+        "email":  "hello@foundersuite.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:01Z"
+    },
+    {
+        "name":  "Solfate Podcast",
+        "email":  "podcast@solfate.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:09Z"
+    },
+    {
+        "name":  "Food Founders (Froghop)",
+        "email":  "froghop@whydigitalmktg.co.uk",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:16Z"
+    },
+    {
+        "name":  "The BOOST Podcast",
+        "email":  "elena@mosaicgrowthpartners.com",
+        "success":  false,
+        "error":  "Exception calling \"Send\" with \"1\" argument(s): \"Mailbox unavailable. The server response was: The mail server could not deliver mail to elena@mosaicgrowthpartners.com. \"",
+        "timestamp":  "2026-05-17T08:03:22Z"
+    },
+    {
+        "name":  "Nick Frost (Solfate)",
+        "email":  "nick@solfate.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:28Z"
+    },
+    {
+        "name":  "James (Solfate)",
+        "email":  "james@solfate.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:36Z"
+    },
+    {
+        "name":  "Transcripted.ai",
+        "email":  "hello@transcripted.ai",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:42Z"
+    },
+    {
+        "name":  "WP-Tonic",
+        "email":  "info@wp-tonic.com",
+        "success":  true,
+        "error":  null,
+        "timestamp":  "2026-05-17T08:03:49Z"
+    }
+]
